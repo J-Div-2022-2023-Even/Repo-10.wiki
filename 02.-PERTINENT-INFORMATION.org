@@ -6,7 +6,7 @@
 * What are the existing solutions to the problem?
   * There are several types of rat trapping machines available, including *snap traps*, *glue traps* , and *electronic traps*. Snap traps are the most common and consist of a spring-loaded bar that snaps down on the rat when triggered by the bait. Glue traps use a sticky adhesive to trap the rat, while electronic traps deliver a high voltage shock to the rodent, killing it instantly.
 * Cost of existing Solutions
-  * Cost Varies from 2000 to till 10-15 thousand.
+  * Cost Varies from 2000 to 10-15 thousand.
 * Where to Place The Rat Trap.
   * When using rat trapping machines, it is important to place them in areas where rats are likely to be present, such as along walls, in dark corners, or near food sources. Additionally, it is crucial to check and dispose of any trapped rats regularly to prevent the spread of disease and unpleasant odors.
 * Components Needed For The Rat Trap
