@@ -1,0 +1,28 @@
+* Why Rat Trappers Are Needed
+  * Even Though no one Wants rats Around,they gravitate naturally to human dwellings. Considering the toll rats have taken on human populations for centuries,rat traps have long been a necessity,whether in an urban,suburban or Rural Setting.
+* What Actually Are Rat Traps.
+  * Rat trapping machines, also known as rat traps or rodent traps, are devices designed to catch and kill rats. These machines work by luring rats with 
+    bait and then triggering a mechanism that traps and kills the rodent.
+* What are the existing solutions to the problem?
+  * There are several types of rat trapping machines available, including *snap traps*, *glue traps* , and *electronic traps*. Snap traps are the most common and consist of a spring-loaded bar that snaps down on the rat when triggered by the bait. Glue traps use a sticky adhesive to trap the rat, while electronic traps deliver a high voltage shock to the rodent, killing it instantly.
+* Where to Place The Rat Trap.
+  * When using rat trapping machines, it is important to place them in areas where rats are likely to be present, such as along walls, in dark corners, or near food sources. Additionally, it is crucial to check and dispose of any trapped rats regularly to prevent the spread of disease and unpleasant odors.
+* Components Needed For The Rat Trap
+   1. Acrylic Sheets
+   2. Neodymium Magnets
+   3. DC Motor
+   4. 9V Battery
+   5. Switch
+   6. Soldering Iron and Wire
+   7. Wires
+   8. Sunboard Sheets
+   9. Thread
+   10. Straw
+* Images OF Different Types Of Rat Traps
+  [[https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Rat_cage_trap_3y08.JPG/240px-Rat_cage_trap_3y08.JPG]]
+  [[https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Rat_caught_in_a_rat_trap.jpg/240px-Rat_caught_in_a_rat_trap.jpg]]
+  [[https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Rattrap_and_mousetrap.JPG/240px-Rattrap_and_mousetrap.JPG]]
+  [[https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/TrappedRat_4448.jpg/240px-TrappedRat_4448.jpg]]
+* Videos 
+  [[https://youtu.be/5qNPjcnMs_8][Rat Trapper Example]]
+  [["C:\Users\kjyot\Downloads\Ever wondered how the Goodnature A24 Trap works_.mp4"][A24 Rat Trapper]]
