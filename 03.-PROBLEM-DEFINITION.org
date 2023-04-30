@@ -1,6 +1,6 @@
 * NEED STATEMENT
   RAT TRAPPING BOT
-* 3.1 QUESTION AND ANSWER
+* 3.1 Question and Answer
   |S.I NO|QUESTIONS|ANSWERS|TYPE|
   |1|What is the Maximum budget required to make Rat Trapper|4000|Constraint|
   |2|Size of the Rat Trapper|Approx 2*2 feet|Constraint|
@@ -20,7 +20,7 @@
   |16|At a Time How many Rats will be Stored|6-7|Constraint|
   |17|Will it Sustain All weather Conditions|Suitable in All Weatger Conditions|Objective|
   |18|Will there be a sound Sensor?|Yes|function|
-* 3.2 BASIC SURVEY AND REQUIREMENTS
+* 3.2 Basic Survey and Requirements
   |S.I No|Observation|Requirements|
   |01|Weight of machine|The Bot Must be Light Weight and Easy to Handle|
   |02|Indication|Should be an indicator for bot|
