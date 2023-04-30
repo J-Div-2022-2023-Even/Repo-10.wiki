@@ -20,4 +20,10 @@
   |16|At a Time How many Rats will be Stored|6-7|Constraint|
   |17|Will it Sustain All weather Conditions|Suitable in All Weatger Conditions|Objective|
   |18|Will there be a sound Sensor?|Yes|function|
-  
+* 3.2 BASIC SURVEY AND REQUIREMENTS
+  |S.I No|Observation|Requirements|
+  |01|Weight of machine|Should weight less than 1 kg|
+  |02|Indication|Should be an indicator for bot|
+  |03|Detection |Sensors Should Work Correctly and Accurately|
+  |04|Cost|Cost Must Be Less Than 4000|	  
+   
