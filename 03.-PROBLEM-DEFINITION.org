@@ -22,7 +22,7 @@
   |18|Will there be a sound Sensor?|Yes|function|
 * 3.2 BASIC SURVEY AND REQUIREMENTS
   |S.I No|Observation|Requirements|
-  |01|Weight of machine|The Bot will Must be Light Weight and Easy to Handle|
+  |01|Weight of machine|The Bot Must be Light Weight and Easy to Handle|
   |02|Indication|Should be an indicator for bot|
   |03|Detection |Sensors Should Work Correctly and Accurately|
   |04|Cost|Cost Must Be Less Than 4000|	  
