@@ -1,0 +1,7 @@
+* 4.1 Establishing Functions
+  |S.I No|Functions Identified|
+  |01|Turn ON/OFF Through Sensors|
+  |02|Close/Open Door Function|
+  |03|Detection Through Sensors|
+  |04|Re Usability|
+  |05|Indicatiopn Through Sound Sensor|
