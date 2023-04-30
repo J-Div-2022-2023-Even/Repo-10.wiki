@@ -5,4 +5,4 @@
   |03|Detection Through Sensors|
   |04|Re Usability|
   |05|Indication Through Sound Sensor|
-* 4.2 FUNCTION TREE
+* 4.2 Function Tree
