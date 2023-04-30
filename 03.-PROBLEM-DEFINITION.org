@@ -26,4 +26,16 @@
   |02|Indication|Should be an indicator for bot|
   |03|Detection |Sensors Should Work Correctly and Accurately|
   |04|Cost|Cost Must Be Less Than 4000|	  
+* 3.3 Identifying Clients Objectives
+  |S.I No|Objectives Identified|
+  |01|Semi-Automatic|
+  |02|Eco Friendly|
+  |03|DC Source|
+  |04|Light Weight|
+  |05|User friendly|
+  |06|Portable|
+  |07|Tunnel Shaped|
+  |08|Suitable in All Weather conditions|
+  * 1.1 PROBLEM DEFINITION
+    
    
