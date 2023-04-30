@@ -4,4 +4,4 @@
   |02|Close/Open Door Function|
   |03|Detection Through Sensors|
   |04|Re Usability|
-  |05|Indicatiopn Through Sound Sensor|
+  |05|Indication Through Sound Sensor|
