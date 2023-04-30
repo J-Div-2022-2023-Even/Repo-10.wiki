@@ -1,3 +1,23 @@
 * NEED STATEMENT
   RAT TRAPPING BOT
 * 3.1 QUESTION AND ANSWER
+  |S.I NO|QUESTIONS|ANSWERS|TYPE|
+  |1|What is the budget required to make Rat Trapper|4000|Constraint|
+  |2|Size of the Rat Trapper|Approx 2*2 feet|Constraint|
+  |3|Time to Build|3-4 Months|Constraint|
+  |4|Whether it should be Automatic or Semi-Automatic|Semi Automatic|Objective|
+  |5|Will Product Harm Any Environment|Eco Friendly|Objective|
+  |6|Will it have Sensors for Turning on/off|Yes|Function|
+  |7|How will the Rat get Trapped|By Closing The Door|Function|
+  |8|What should be the power Input|DC source|Objective|
+  |9|What Should be the Weight of Machine|Light Weight|Objective|
+  |10|Will it be Easy to Use|User Friendly|Objective|
+  |11|How will the Machine Detects The Rat|Through Sensor|Function|
+  |12|Can we carry this Machine|Portable|Objective|
+  |13|Should it be Re-Usable|Re-Usable|Function|
+  |14|For how long the machine will Work|5-6 Hours|Constraint|
+  |15|Structure Type?|Tunnel Shaped|Objrctive|
+  |16|At a Time How many Rats will be Stored|6-7|Constraint|
+  |17|Will it Sustain All weather Conditions|Suitable in All Weatger Conditions|Objective|
+  |18|Will there be a sound Sensor?|Yes|function|
+  
