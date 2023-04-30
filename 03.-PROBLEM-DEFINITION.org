@@ -47,7 +47,7 @@
   |05|Rat Storing=6-7 Rats|
 * PROBLEM DEFINITION Version 1.2
   We need to Design A Rat Trapping Bot which is Semi-Automatic,Eco Friendly,which is Light in Weight,User Friendly,Which Is Portable And Which Uses DC Source To Operate and Also Can Sustaian All Weather Conditions.Which Will be built under 4000Rs with size approximately 2*2 feet,Which will be built under 3 Months and Has Run time of 5-6 hours and Which can Store 6-7 Rats.
-* 3.5 Identifying Functions
+* 3.5 Establishing Functions
   |S.I No|Functions Identified|
   |01|Turn ON/OFF Through Sensors|
   |02|Close/Open Door Function|
