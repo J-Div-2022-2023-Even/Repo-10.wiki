@@ -7,4 +7,7 @@
   |05|Indication Through Sound Sensor|
 * 4.2 Function Tree
   [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/J-T10%20Function%20Tree.jpg]]
+
+* 4.3 Morphological Chart
+
    
