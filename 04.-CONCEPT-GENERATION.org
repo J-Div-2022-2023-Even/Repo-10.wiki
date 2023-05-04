@@ -5,7 +5,7 @@
   |03|Detection Through Sensors|
   |04|Re Usability|
   |05|Indication Through Sound Sensor|
-* 4.2 Function TreeDHITYA
+* 4.2 Function Tree
   [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/J-T10%20Function%20Tree.jpg]]
 
 * 4.3 Morphological Chart
@@ -16,9 +16,9 @@
 
 | |CONCEPT 1|CONCEPT 2|CONCEPT 3|CONCEPT 4|CONCEPT 5|
 |-|---------|---------|---------|---------|---------|
-|1 TUNNEL SHAPE | | | | |
-|2|SQUARE SHAPE | | | | |
-|3 |RECTANGULAR SHAPE | | | | |
+|1 TUNNEL SHAPE |MOTION SENSOR | | | |
+|2|SQUARE SHAPE |IR SENSOR | | | |
+|3 |RECTANGULAR SHAPE |IR SENSOR | | | |
 | 4|CUBOIDAL | | | | |
 | 5| CUBOIDAL| | | | |
 
