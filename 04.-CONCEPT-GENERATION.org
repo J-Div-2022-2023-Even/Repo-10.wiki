@@ -10,8 +10,8 @@
 
 * 4.3 Morphological Chart
 |Serial No|Subfunctions|Means1|Means2|Means3|Means4|
-|01|Detect the Motion|IR Sensor[[https://www.easyelectronics.in/image/cache/catalog/ir-sensor_2048x2048-1000x1000.jpg]]|Proximity Sensor[[https://tse4.mm.bing.net/th?id=OIP.f2hEX2RoBQtxkzIHRh8ezQHaGb&pid=Api&P=0]]|Ultrasonic[[https://tse4.mm.bing.net/th?id=OIP.0q77_HfiKG-JippPmSx4EQHaEl&pid=Api&P=0]]|Motion Sensor[[https://tse1.mm.bing.net/th?id=OIP.6ImCOmaT1xIaRAeDigSaWAHaFj&pid=Api&P=0]]|
-|02|Send Signals To the Control Unit|IR Sensor[[https://www.easyelectronics.in/image/cache/catalog/ir-sensor_2048x2048-1000x1000.jpg]]|Proximity Sensor[[https://tse4.mm.bing.net/th?id=OIP.f2hEX2RoBQtxkzIHRh8ezQHaGb&pid=Api&P=0]]|Ultrasonic|Motion Sensor|
+|01|Detect the Motion|IR Sensor[[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/IR%20Sensor.jpg]]|Proximity Sensor [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Proximity.jpg]]|Ultrasonic [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Ultrasonic.png]]|Motion Sensor [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Motion%20Sensor.jpg]]|
+|02|Send Signals To the Control Unit|IR Sensor[[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/IR%20Sensor.jpg]]|Proximity Sensor [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Proximity.jpg]]|Ultrasonic[[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Ultrasonic.png]]|Motion Sensor[[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Motion%20Sensor.jpg]]|
 |03|Turn ON the Motor|Physical Switch|Arduino|Sensor|----|
 |04|Close The Door|Servo Motor|Stepper Motor|Gear Mechanisms|---|
 |05|Turn OFF the Motor|Arduino|Sensor|Physical Switch|---|
