@@ -5,7 +5,7 @@
   |03|Detection Through Sensors|
   |04|Re Usability|
   |05|Indication Through Sound Sensor|
-* 4.2 Function Tree
+* 4.2 Function TreeDHITYA
   [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/J-T10%20Function%20Tree.jpg]]
 
 * 4.3 Morphological Chart
@@ -24,10 +24,10 @@
 
 *GENERATED CONCEPTS*
 
-DESIGN 1 BY JYOTIRADH
+DESIGN 1 BY SAMRUDDH
 [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/WhatsApp%20Image%202023-05-03%20at%2020.29.32.jpg]]
 
-DESIGN 2 BY GAURI
+DESIGN 2 BY RAKSHITH
 
 [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/WhatsApp%20Image%202023-05-03%20at%2020.29.21.jpg]]
 
@@ -37,10 +37,10 @@ DESIGN 3 BY ADITI
 [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/WhatsApp%20Image%202023-05-03%20at%2020.29.07.jpg]]
 
 
-DESIGN 4 BY SAMRUDDH
+DESIGN 4 BY GAURI
 [[ https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/WhatsApp%20Image%202023-05-03%20at%2020.28.35.jpg]]
 
-DESIGN 5 BY RAKSHITH
+DESIGN 5 BY JYOTIRA
 
 [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/WhatsApp%20Image%202023-05-03%20at%2020.26.54.jpg]]
 
