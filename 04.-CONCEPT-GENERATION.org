@@ -16,18 +16,7 @@
 |04|Close The Door|Servo Motor[[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Servo%20Motor.jpeg]]|Stepper Motor[[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Stepper%20Motor.jpeg]]|Gear Mechanisms[[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/gears.jpeg]]|---|
 |05|Turn OFF the Motor|Arduino[[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Arduino%20Mega.jpeg]]|Sensor[[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Sensor.jpeg]]|Physical Switch[[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Physical%20Switch.jpeg]]|---|
 
-
-** *4.4 SELECTION OF MEANS FOR MORPHOLOGICAL CHART*
-
-| |CONCEPT 1|CONCEPT 2|CONCEPT 3|CONCEPT 4|CONCEPT 5|
-|-|---------|---------|---------|---------|---------|
-|1 TUNNEL SHAPE |MOTION SENSOR | | | |
-|2|SQUARE SHAPE |IR SENSOR | | | |
-|3 |RECTANGULAR SHAPE |IR SENSOR | | | |
-| 4|CUBOIDAL | | | | |
-| 5| CUBOIDAL| | | | |
-
-*GENERATED CONCEPTS*
+* 4.4GENERATED CONCEPTS*
 
 DESIGN 1 BY SAMRUDDH
 [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/WhatsApp%20Image%202023-05-03%20at%2020.29.32.jpg]]
@@ -45,9 +34,21 @@ DESIGN 3 BY ADITI
 DESIGN 4 BY GAURI
 [[ https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/WhatsApp%20Image%202023-05-03%20at%2020.28.35.jpg]]
 
-DESIGN 5 BY JYOTIRA
+DESIGN 5 BY JYOTIRADHITYA
 
 [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/WhatsApp%20Image%202023-05-03%20at%2020.26.54.jpg]]
+
+
+* 4. SELECTION OF MEANS FOR MORPHOLOGICAL CHART
+
+| |CONCEPT 1|CONCEPT 2|CONCEPT 3|CONCEPT 4|CONCEPT 5|
+|-|---------|---------|---------|---------|---------|
+|1 TUNNEL SHAPE |MOTION SENSOR | | | |
+|2|SQUARE SHAPE |IR SENSOR | | | |
+|3 |RECTANGULAR SHAPE |IR SENSOR | | | |
+| 4|CUBOIDAL | | | | |
+| 5| CUBOIDAL| | | | |
+
 
 
    
