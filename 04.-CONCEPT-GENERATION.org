@@ -45,9 +45,9 @@ DESIGN 5 BY JYOTIRADHITYA
 |-|---------|---------|---------|---------|---------|
 |1 |TUNNEL SHAPE|MOTION SENSORSQUARE SHAPE|RECTANGULAR SHAPE|CUBOIDAL|CUBOIDAL|
 |2|MOTION SENSOR|IR SENSOR|IR SENSOR|PROXIMITY SENSOR|IR SENSOR|
-|3 |Dc Motor|Stepper Motor|Servo Motor|DC Motor|Servo Motor|
-| 4|Arduino|Physical Switch|Arduino |Arduino|sensors|
-| 5||| | | |
+|3|Dc Motor|Stepper Motor|Servo Motor|DC Motor|Servo Motor|
+|4|Arduino|Physical Switch|Arduino |Arduino|sensors|
+
 
 
 
