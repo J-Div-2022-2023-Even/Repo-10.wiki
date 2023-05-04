@@ -12,9 +12,9 @@
 |Serial No|Subfunctions|Means1|Means2|Means3|Means4|
 |01|Detect the Motion|IR Sensor[[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/IR%20Sensor.jpg]]|Proximity Sensor [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Proximity.jpg]]|Ultrasonic [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Ultrasonic.png]]|Motion Sensor [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Motion%20Sensor.jpg]]|
 |02|Send Signals To the Control Unit|IR Sensor[[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/IR%20Sensor.jpg]]|Proximity Sensor [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Proximity.jpg]]|Ultrasonic[[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Ultrasonic.png]]|Motion Sensor[[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Motion%20Sensor.jpg]]|
-|03|Turn ON the Motor|Physical Switch|Arduino|Sensor|----|
-|04|Close The Door|Servo Motor|Stepper Motor|Gear Mechanisms|---|
-|05|Turn OFF the Motor|Arduino|Sensor|Physical Switch|---|
+|03|Turn ON the Motor|Physical Switch[[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Physical%20Switch.jpeg]]|Arduino[[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Arduino%20Mega.jpeg]]|Sensor[[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Sensor.jpeg]]|----|
+|04|Close The Door|Servo Motor[[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Servo%20Motor.jpeg]]|Stepper Motor[[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Stepper%20Motor.jpeg]]|Gear Mechanisms[[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/gears.jpeg]]|---|
+|05|Turn OFF the Motor|Arduino[[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Arduino%20Mega.jpeg]]|Sensor[[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Sensor.jpeg]]|Physical Switch[[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Physical%20Switch.jpeg]]|---|
 
 
 ** *4.4 SELECTION OF MEANS FOR MORPHOLOGICAL CHART*
