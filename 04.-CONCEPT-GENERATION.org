@@ -9,7 +9,12 @@
   [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/J-T10%20Function%20Tree.jpg]]
 
 * 4.3 Morphological Chart
-
+|Serial No|Subfunctions|Means1|Means2|Means3|Means4|
+|01|DETECT THE MOTION|IR Sensor|Proximity Sensor|Ultrasonic|Motion Sensor|
+|02|Send Signals To the Control Unit|IR Sensor|Proximity Sensor|Ultrasonic|Motion Sensor|
+|03|Turn ON the Motor|Physical Switch|Arduino|Sensor|----|
+|04|Close The Door|Servo Motor|Stepper Motor|Gear Mechanisms|---|
+|05|Turn OFF the Motor|Arduino|Sensor|Physical Switch|---|
 
 
 ** *4.4 SELECTION OF MEANS FOR MORPHOLOGICAL CHART*
