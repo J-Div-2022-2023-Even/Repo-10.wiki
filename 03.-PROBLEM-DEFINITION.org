@@ -37,7 +37,7 @@
   |07|Tunnel Shaped|
   |08|Suitable in All Weather conditions|
 * PROBLEM DEFINITION Version 1.1
-   We need to design A Rat trapping bot which is Semi-Automatic,eco friendly,which is light in weight,user friendly,which is portable and which uses DC source to operate and also can sustaian all weather conditions.
+   Design a Eco friendly, user friendly, semi-automatic, lightweight, portable rat trapping machine.
 * 3.4 Identifying Constraints
   |S.I No|Constraints Identified|
   |01|Budget=4000|
@@ -46,7 +46,7 @@
   |04|Machine Work Time=5-6 Hours|
   |05|Rat Storing=6-7 Rats|
 * PROBLEM DEFINITION Version 1.2
-  We need to design A Rat trapping bot which is Semi-Automatic,eco friendly,which is light in weight,user friendly,which is portable and which uses DC source to operate and also can sustaian all weather conditions.Which will be built under 4000Rs with size approximately 2*2 feet,which will be built under 3 months and has run time of 5-6 hours and which can Store 6-7 rats.
+ Design a Eco friendly, user friendly, semi-automatic, lightweight, portable rat trapping machine. which will be built Under R.s 4000,size will be of 2*2 feet, will be built in 3-4 months  will work for 5-6 Hours at one stretch and has the capability to store 6-7 rats at a time
 * 3.5 Establish Functions
   |S.I No|Functions Identified|
   |01|Turn ON/OFF Through Sensors|
