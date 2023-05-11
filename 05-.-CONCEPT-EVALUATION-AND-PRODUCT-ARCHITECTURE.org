@@ -86,11 +86,11 @@
 
 * 5.5 INTERACTION BETWEEN SUBSYSTEMS**
 SUBSYSTEM LIST
-|SL NO.|SUBSYSTEM|
-|------|---------|
+|si no.|Subsystem|
 |1|SENSING|
 |2|TRAPPING|
 |3|STORING|
+|-|---|
 
 |SUBSYSTEM 1|SUBSYSTEM 2|SUBSYSTEM 3|
 |-----------|-----------|-----------|
