@@ -4,4 +4,17 @@
   [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Circuit%20Expo.jpg]]
 * 6.3 FLOW CHART
   [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/flow%20chart%20(2).JPG]]
+* 6.4 BILL OF MATERIAL
+|SL.No|COMPONENTS|DESCRIPTION|QUANTITY|
+|01|DC Motor|12V|02|
+|02|IR Sensor|-|02|
+|03|Arduino Micro Controller|Mega 2560|01|
+|04|Relay Module|2 Ch|1|
+|05|Adapter|12V|01|
+|06|Adapter|05v|01|
+|07|Nut and bolts|3mm|25|
+|08|Acrylic Sheets|10mm|06|
+|09|L Clamp|-|15|
+|10|Glue|Fevicol|02|
+|11|
   
