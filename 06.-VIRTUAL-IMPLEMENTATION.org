@@ -1,5 +1,5 @@
 * 6.1 3D MODELING
-  [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Rat%20proto%204.jpg]]
+  [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/RAT%20TRAPPER%20FINAL%201.png]]
 * 6.2 CIRCUIT DIAGRAM
   [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Circuit%20Expo.jpg]]
 * 6.3 FLOW CHART
@@ -16,5 +16,5 @@
 |08|Acrylic Sheets|10mm|06|
 |09|L Clamp|-|15|
 |10|Glue|Fevicol|02|
-|11|
+|11|PVC PIPE|6 Inches|01|
   
