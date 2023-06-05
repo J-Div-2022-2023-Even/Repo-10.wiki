@@ -1,7 +1,7 @@
 * 6.1 3D MODELING
   [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/RAT%20TRAPPER%20FINAL%201.png]]
 * 6.2 CIRCUIT DIAGRAM
-![Screenshot (18)](https://github.com/J-Div-2022-2023-Even/Repo-10/assets/130633151/b2cf0e6f-444b-47eb-aa57-39b5c1d9323f)
+[[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Screenshot%20(18).png]]
 
 * 6.3 FLOW CHART
   [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/flow%20chart%20(2).JPG]]
