@@ -4,6 +4,14 @@
 [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/2DP3.jpg]]
 * 6.2 3D MODELING
   [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/RAT%20TRAPPER%20FINAL%201.png]]
+* 6.2.1 COMPONENT BOX
+[[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/COMPONENT%20BOX.png]]
+* 6.2.2 STORAGE BOX
+[[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/EXPO%20BOX.png]]
+* 6.2.3 TUNNEL
+[[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/EXPO%20PIPE.png]]
+* 6.2.4 DOOR
+[[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/PIPE%20DOOR.png]]
 * 6.3 CIRCUIT DIAGRAM
 [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Screenshot%20(18).png]]
 
