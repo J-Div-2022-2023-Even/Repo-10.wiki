@@ -41,6 +41,5 @@ Motor sizing refers to the process of picking the correct motor for a given load
 
 |Sl No|Component|Quantity|Voltage|Operating Current|Total Current|Total Current with FOS|
 |01|DC Motor|2|12V|300mA|600mA|720mA|
-1. The relationship between Power, Speed and Torque:
-  [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/powertorque.png]]
+
   
