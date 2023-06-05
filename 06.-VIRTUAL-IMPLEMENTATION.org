@@ -31,4 +31,5 @@
 |10|Glue|Fevicol|02|
 |11|PVC PIPE|6 Inches|01|
 |12|LED|-|2|
+|13|BUZZER|-|1|
   
