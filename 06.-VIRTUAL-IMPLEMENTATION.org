@@ -1,11 +1,13 @@
-* 6.1 3D MODELING
+* 6.1 2D MODELING
+[[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/2dp1.jpg]]
+* 6.2 3D MODELING
   [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/RAT%20TRAPPER%20FINAL%201.png]]
-* 6.2 CIRCUIT DIAGRAM
+* 6.3 CIRCUIT DIAGRAM
 [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/Screenshot%20(18).png]]
 
-* 6.3 FLOW CHART
+* 6.4 FLOW CHART
   [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/flow%20chart%20(2).JPG]]
-* 6.4 BILL OF MATERIAL
+* 6.5 BILL OF MATERIAL
 |SL.No|COMPONENTS|DESCRIPTION|QUANTITY|
 |01|DC Motor|12V|02|
 |02|IR Sensor|-|02|
