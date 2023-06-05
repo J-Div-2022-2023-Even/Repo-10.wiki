@@ -32,4 +32,6 @@
 |11|PVC PIPE|6 Inches|01|
 |12|LED|-|2|
 |13|BUZZER|-|1|
+* 6.6 3D Model
+[[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/CAD%20Files/EXPO%20CAD.zip][Zip File containg 3d models]]
   
