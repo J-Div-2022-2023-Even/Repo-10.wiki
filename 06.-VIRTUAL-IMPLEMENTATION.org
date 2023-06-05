@@ -1,6 +1,6 @@
- 6.1 2D MODELING
+* 6.1 2D MODELS
 [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/2dp1.jpg]]
-   [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/2DP2.jpg]]
+  [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/2DP2.jpg]]
 [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/2DP3.jpg]]
 * 6.2 3D MODELING
   [[https://github.com/J-Div-2022-2023-Even/Repo-10/blob/main/wiki_images/RAT%20TRAPPER%20FINAL%201.png]]
