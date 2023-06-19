@@ -1,21 +1,31 @@
 
 * Volume of Doors
-   Volume=2*pi*r^3
-          =2/3*3.14*10^3
-          =2.09*1000
-          Volume=2,093.33cm^3
+   1. Volume=2/3*pi*r^3
+          =2/3*3.14*5^3
+          =2.09*125
+          
+Volume=261.833cm^3
+   1. Mass=Density*Volume
+        1.18 g/cm^3*261.833
+       
 
+Mass=308.7228g
+      
+ Mass=0.308kg
 
-Mass of 1 Door = 10(Approx)
-Total mass = 20
+* Motor Sizing
+  F=M*g*u
+   =0.308*9.8*0.6
+  F=1.8110
+  Torque=F*r
+        =1.8110*5
+        =9.055
+  Torque*FOS=9.055*1.5
+            =13.58 kg-cm
+Hence we Require 10 Rpm Motor
 
-Torque = μ * total mass * g * perpendicular distance where g is 9.8 By solving above calculation
-       =  0.6*20*9.8*
-Total torque * safety = 
-Motor required = 30 rpm
+* Adapter Sizing
 
-**ADAPTER SIZING**
+ADAPTER FOR ONE DC MOTOR 300*1.2*2=720mA which is nearly 01A adaptor is used
 
-ADAPTER FOR ONE DC MOTOR 300*1.2=360mA which is nearly 0.5A adaptor is used
-
-HENCE REQUIRED ADAPTOR USED FOR OUR COURSE PROJECT IS 0.5A ADAPTOR.
+HENCE REQUIRED ADAPTOR USED FOR OUR COURSE PROJECT IS 1A ADAPTOR.
