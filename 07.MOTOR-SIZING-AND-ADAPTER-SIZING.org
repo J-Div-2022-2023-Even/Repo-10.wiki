@@ -1,17 +1,17 @@
 
 * Volume of Doors
    Volume=2*pi*r^3
-          =2/3*3.14*20^3
-          =2.09*8000
-          Volume=16,746cm^3
+          =2/3*3.14*10^3
+          =2.09*1000
+          Volume=2,093.33cm^3
 
 
 Mass of 1 Door = 10(Approx)
 Total mass = 20
 
 Torque = μ * total mass * g * perpendicular distance where g is 9.8 By solving above calculation
-       =  50240*20*9.8
-Total torque * safety = 5.7
+       =  0.6*20*9.8*
+Total torque * safety = 
 Motor required = 30 rpm
 
 **ADAPTER SIZING**
