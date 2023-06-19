@@ -16,12 +16,16 @@ Mass=308.7228g
 * Motor Sizing
   F=M*g*u
    =0.308*9.8*0.6
-  F=1.8110
-  Torque=F*r
+  
+F=1.8110
+  
+Torque=F*r
         =1.8110*5
         =9.055
-  Torque*FOS=9.055*1.5
+  
+Torque*FOS=9.055*1.5
             =13.58 kg-cm
+
 Hence we Require 10 Rpm Motor
 
 * Adapter Sizing
