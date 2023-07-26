@@ -26,10 +26,19 @@ Torque=F*r
 Torque*FOS=9.055*1.5
             =13.58 kg-cm
 
-Hence we Require 10 Rpm Motor
+
 
 * Adapter Sizing
+|SI.No|Components|Quantity|Operating Voltage|Operating current|Total Current|
+|01|Arduino Mega 2560|1|5v|100mA|1*100=100mA|
+|02|Servo Motor|2|5v|700mA|2*700=1400mA(1.4A)|
+|03|IR Sensor|2|5v|20mA|2*20=40mA|
 
-ADAPTER FOR ONE DC MOTOR 300*1.2*2=720mA which is nearly 12V 1A adaptor is used
+1. Total Current=200mA+1400mA+40mA
+                =1640mA(1.6mA)
+2. Total Current with factor of Safety=200*1.2+1400*1.2+40*1.2
+                                      =1968mA
+* Adapter Selection
+5v:2amp separate adapter for each servo motor.
+5v:1amp for Arduino mega 2560.
 
-HENCE REQUIRED ADAPTOR USED FOR OUR COURSE PROJECT IS 12V 1A ADAPTOR.
