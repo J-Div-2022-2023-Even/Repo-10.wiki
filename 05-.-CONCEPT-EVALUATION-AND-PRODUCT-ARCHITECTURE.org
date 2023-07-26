@@ -87,29 +87,29 @@
 * 5.5 INTERACTION BETWEEN SUBSYSTEMS**
 SUBSYSTEM LIST
 |si no.|Subsystem|
-|1|SENSING|
-|2|TRAPPING|
-|3|STORING|
+|1|Sensing|
+|2|Trapping|
+|3|Component Box|
 |-|---|
 
 |SUBSYSTEM 1|SUBSYSTEM 2|SUBSYSTEM 3|
 |-----------|-----------|-----------|
-|Spatial|Yes|yes|
-|Data|Yes|Yes|
-|Material| -| -|
+|Spatial|-|-|
+|Data|-|-|
+|Material| Yes| -|
 
 
 |SUBSYSTEM 2|SUBSYSTEM 1|SUBSYSTEM 3|
 |-----------|-----------|-----------|
-|Spatial|Yes|yes|
-|Data|Yes|-|
-|Material| -|yes |
+|Spatial|-|-|
+|Data||Yes|
+|Material| -|- |
 
 
 |SUBSYSTEM 3|SUBSYSTEM 1|SUBSYSTEM 2|
 |-----------|-----------|-----------|
-|Spatial|Yes||
-|Data|Yes|-|
+|Spatial|-|-|
+|Data|Yes|Yes|
 |Material|- |- |
 
 
